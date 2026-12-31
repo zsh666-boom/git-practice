@@ -11,6 +11,6 @@ def subtract(a, b):
 
 
 if __name__ == "__main__":
-    print("计算器版本：1.0")
+    print("计算器版本：3.0")
     print(add(10, 5))
     print(subtract(10, 5))
